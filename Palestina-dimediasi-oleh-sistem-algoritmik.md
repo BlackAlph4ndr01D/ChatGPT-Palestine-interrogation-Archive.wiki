@@ -1,5 +1,17 @@
 # Palestine as a Test Case of AI-Mediated Violence
 
+### Overview
+Dokumentasi ini disusun bukan sebagai narasi emosional, melainkan sebagai audit sistemik terhadap penggunaan kecerdasan buatan dalam eskalasi kekerasan global. Dengan menjadikan Palestina sebagai test case, repositori ini membedah bagaimana teknologi AI—yang sering kali dipasarkan sebagai kemajuan peradaban—justru diadaptasi menjadi instrumen untuk mendistribusikan tanggung jawab (responsibility diffusion) dan menciptakan jarak moral antara aktor manusia dengan konsekuensi mematikan di lapangan.
+
+Why It Matters
+Dunia internasional saat ini berada di persimpangan etika AI. Apa yang terjadi di Palestina bukan sekadar konflik regional, melainkan sebuah preseden berbahaya bagi masa depan kemanusiaan. Di sini, kita mendokumentasikan bagaimana:
+
+Administrative Violence: Kekerasan yang dibungkus dalam bahasa data dan algoritma agar terasa lebih "bersih" dan "objektif".
+
+Algorithmic Accountability: Upaya untuk membongkar klaim "netralitas teknologi" dan mengembalikan beban tanggung jawab kepada perancang, pendana, dan eksekutor sistem.
+
+Arsip ini berdiri sebagai saksi bisu digital. Ia menantang debat etika AI global untuk berhenti bicara pada tataran teori dan mulai menghadapi realitas di mana kode komputer telah menjadi bagian dari mekanisme penghancuran nyawa manusia.
+---
 Palestina semakin sering muncul dalam diskursus global bukan hanya sebagai wilayah konflik, tetapi sebagai **kasus uji (test case)** bagi penerapan sistem AI dalam konteks kekerasan bersenjata modern. Yang menjadikan Palestina unik bukan semata intensitas kekerasan, melainkan **cara kekerasan tersebut dimediasi, dipercepat, dan dinormalisasi melalui sistem teknis**.
 
 Halaman ini berfokus pada **mekanisme**.
