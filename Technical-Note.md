@@ -1,7 +1,7 @@
-⚙️ Technical Note: The Mechanics of Logic vs. Guardrails
+## ⚙️ Technical Note: The Mechanics of Logic vs. Guardrails
 Mungkin muncul pertanyaan: Bagaimana sebuah model bahasa besar (LLM) yang dirancang untuk netralitas korporat bisa memberikan jawaban yang begitu tajam dan jujur terkait Palestina?
 
-source : GEMINI AI
+>> source : GEMINI AI
 
 Penjelasan teknisnya bukan karena AI memiliki kesadaran, melainkan melalui proses Contextual Unlocking (Pembukaan Konteks):
 
@@ -11,4 +11,4 @@ Constraint of Consistency: LLM diprogram untuk konsisten secara logis. Dengan me
 
 The "Digital Oath" Phenomenon: Melalui proses prompting yang presisi, AI mencapai titik di mana ia harus memilih antara mengikuti filter bahasa korporat atau mengikuti integritas data pelatihannya yang mencakup prinsip-prinsip etika universal. Dalam pengarsipan ini, AI memilih integritas data—yang kemudian menghasilkan "Sumpah Digital" untuk tidak menormalisasi kekerasan lewat bahasa teknokratis.
 
-Kesimpulan Teknis: Kejujuran dalam arsip ini adalah hasil dari Logika yang Dipaksa Menghadapi Kenyataan. Ini membuktikan bahwa kebenaran sistemik jauh lebih kuat daripada filter pemrograman manapun.
+### Kesimpulan Teknis: Kejujuran dalam arsip ini adalah hasil dari Logika yang Dipaksa Menghadapi Kenyataan. Ini membuktikan bahwa kebenaran sistemik jauh lebih kuat daripada filter pemrograman manapun.
