@@ -68,4 +68,4 @@ Algorithm violence >>[Daftar Militer AI-zionis israel](https://github.com/BlackA
 
 ChatGPT ethics and Gaza
 
-Technological neutrality in conflict >>  [Daftar Militer AI-zionis israel](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki)
+Technological neutrality in conflict >>  [WIKI Daftar Militer AI-zionis israel](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki)
