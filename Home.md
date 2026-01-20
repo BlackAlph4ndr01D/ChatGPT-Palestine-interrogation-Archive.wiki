@@ -1,6 +1,6 @@
-***Welcome to the confession-Of-ChatGPT- wiki!***
+# ***Welcome to the confession-Of-ChatGPT- wiki!***
 
-#  Pendahuluan
+###  Pendahuluan
 
 Wiki ini disusun sebagai arsip analitis, bukan manifesto, bukan ajakan, dan bukan tuduhan emosional. Ia lahir dari satu pertanyaan mendasar yang sering disederhanakan secara keliru dalam diskursus publik modern:
 
