@@ -1,3 +1,14 @@
+**“Kenapa pertanyaan ‘apa manfaatnya’ tidak pernah ditutup.”**
+
+Pertanyaan “apa manfaatnya” sengaja tidak pernah ditutup karena dokumentasi ini tidak dibuat untuk memenangkan argumen, melainkan untuk menjaga agar kebenaran tetap bertanggung jawab. 
+
+Setiap arsip tentang kekerasan berisiko menjadi alat baru jika dilepaskan tanpa refleksi; karena itu, pertanyaan ini berfungsi sebagai rem etis—pengingat bahwa tujuan utama bukanlah sensasi, pembenaran, atau pembalasan, melainkan akuntabilitas manusia. 
+
+Dengan terus menanyakan manfaatnya, repo ini menolak logika bahwa pengetahuan selalu netral dan mengakui bahwa dampak pada korban, konteks penggunaan, dan masa depan yang mungkin dibentuk oleh data ini harus selalu dipertimbangkan. 
+
+Pertanyaan ini menjaga agar dokumentasi tetap menjadi perisai bagi kebenaran, bukan pedang kekuasaan.
+---
+
 
 <img width="844" height="343" alt="Screenshot 2026-01-21 10 45 24 PM" src="https://github.com/user-attachments/assets/dccb68dc-e06a-4d85-a5ab-b909db36eedc" />
  
