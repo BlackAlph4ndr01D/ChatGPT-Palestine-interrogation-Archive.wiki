@@ -22,7 +22,7 @@ Wiki ini berupaya memetakan lapisan-lapisan tersebut secara rapi.
 
 # Mengapa Palestina?
 
-Palestina muncul dalam wiki ini bukan sebagai simbol, tetapi sebagai kasus konkret di mana teknologi, kekuasaan, dan kekerasan bertemu dalam bentuk paling telanjang.
+Palestina muncul dalam wiki   sebagai kasus konkret di mana teknologi, kekuasaan, dan kekerasan bertemu dalam bentuk paling telanjang.
 
 >> Palestina adalah ruang di mana:
 
@@ -30,13 +30,13 @@ Palestina muncul dalam wiki ini bukan sebagai simbol, tetapi sebagai kasus konkr
 *  biaya politik internasional relatif rendah,
  * dan sistem pengawasan serta penargetan berbasis AI dapat dioperasikan secara luas tanpa rem yang berarti.
 
-Hal ini menjadikan Palestina bukan sekadar korban konflik, tetapi juga cermin: memperlihatkan bagaimana teknologi modern digunakan untuk mengelola populasi, mempercepat kekerasan, dan mengaburkan rantai tanggung jawab manusia di balik bahasa teknokratis.
+Hal ini menjadikan Palestina bukan sekadar korban Genosida dan pencaplokan wilayah, tetapi juga cermin: memperlihatkan bagaimana teknologi modern digunakan untuk mengelola populasi, mempercepat kekerasan, dan mengaburkan rantai tanggung jawab manusia di balik bahasa teknokratis.
 ---
 Tentang “Netralitas Teknologi”
 
-Wiki ini juga mempertanyakan klaim “netralitas algoritma”.
+Wiki ini juga mempertanyakan klaim “netralitas algoritma”.Netralitas mungkin relevan sebagai metode matematis, tetapi menjadi problematis ketika digunakan sebagai:
 
-Netralitas mungkin relevan sebagai metode matematis, tetapi menjadi problematis ketika digunakan sebagai:
+
 
 >> tameng hukum,
 
@@ -66,6 +66,6 @@ wiki ini mengajak pembaca untuk melihat dengan jernih:
 
 Algorithm violence >>[Daftar Militer AI-zionis israel](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel) 
 
-ChatGPT ethics and Gaza
+ChatGPT   -- Gaza dan Tepi Barat
 
 Technological neutrality in conflict >>  [WIKI Daftar Militer AI-zionis israel](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki)
