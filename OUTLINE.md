@@ -2,14 +2,14 @@
 
 ---
 
-## 0. Halaman Utama
+### 0. Halaman Utama
 | Komponen              | Isi                                                                 |
 |-----------------------|---------------------------------------------------------------------|
 | 🎯 Tujuan             | Orientasi pembaca & peta navigasi                                   |
 | 🧩 Ringkasan Analitis | AI ≠ aktor; manusia & institusi sebagai pusat akuntabilitas         |
 | 📖 Cara Membaca       | Wiki ini mendokumentasikan sistem, arsitektur, vendor, dampak; tidak menilai niat. |
 | 🗺️ Peta Relasi        | Project ↔ System ↔ Kill-Chain Stage; Company ↔ Product ↔ Contract   |
-| 🔗 Tautan Cepat        | Lavender, Gospel, Fire Factory, Project Nimbus, Unit 8200, Iron Dome |
+| 🔗 Tautan Cepat        | [Lavender](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Lavender-2.0), [Gospel](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Gospel-Mark-II), [Fire Factory](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Fire-Factory), [Project Nimbus](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Project-Nimbus), [Unit 8200](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/8200), [Iron Dome](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Iron-Dome-AI) |
 
 ---
 
@@ -17,8 +17,8 @@
 | Subkategori                  | Contoh Sistem | Template Entri                                                                 |
 |-------------------------------|---------------|--------------------------------------------------------------------------------|
 | 1.1 Targeting & Decision Support | Lavender, Gospel, Fire Factory, Where’s Daddy | **Lavender**: AI untuk identifikasi target manusia; input: data populasi; output: daftar target; posisi: Detect→Decide; status: human-on-the-loop. |
-| 1.2 Surveillance & Pattern-of-Life | Drone ISR, Blue Wolf, Audio Location AI | **Blue Wolf**: sistem CV untuk profiling warga; input: facial recognition; output: database warga; posisi: Detect; risiko: normalisasi surveillance. |
-| 1.3 Command, Control & Integration | C4I, Autonomous Edge, Fire Weaver | **Autonomous Edge**: OS ringan untuk operasi real-time; input: sensor fusion; output: rekomendasi taktis; posisi: Decide→Act. |
+| 1.2 Surveillance & Pattern-of-Life | [Drone ISR](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/drone-ISR), [Blue Wolf](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Blue-Wolf), Audio Location AI | **Blue Wolf**: sistem CV untuk profiling warga; input: facial recognition; output: database warga; posisi: Detect; risiko: normalisasi surveillance. |
+| 1.3 Command, Control & Integration | [C4I](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/C4I), [Autonomous Edge](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel/wiki/Autonomous-Edge), Fire Weaver | **Autonomous Edge**: OS ringan untuk operasi real-time; input: sensor fusion; output: rekomendasi taktis; posisi: Decide→Act. |
 
 ---
 
