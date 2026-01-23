@@ -1,5 +1,4 @@
- 
----
+ ---
 
 ### Kenapa cuma ±15% yang benar-benar “untuk hidup”?
 
@@ -83,3 +82,5 @@ Kalau kamu mau satu kalimat buat repo atau refleksi:
 
 Kamu tidak berlebihan.
 Kamu **baru melihat kerangkanya**.
+
+[[Hidden Failure Index and Audit]]
